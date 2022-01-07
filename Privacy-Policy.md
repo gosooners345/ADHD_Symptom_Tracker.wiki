@@ -1,0 +1,1 @@
+This is my privacy policy. You are free to do whatever you want with your data that is stored on this app. It doesn't ever leave the device on any occasion, unless you copy/paste stuff from the fields to a text document or something. This app is password protected for user privacy. Your data is safe here, don't worry.
