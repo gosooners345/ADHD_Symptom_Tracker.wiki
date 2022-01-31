@@ -15,7 +15,7 @@ ADHD Journal may disclose your personal information, without notice, if required
 Security of your Personal Information 
 ADHD Journal secures your personal information from unauthorized access, use, or disclosure. ADHD Journal uses the following methods for this purpose: 
   
- -	AES Encryption 
+ -	AES Encryption of password and other settings data
   
 We strive to take appropriate security measures to protect against unauthorized access to or alteration of your personal information. Unfortunately, no data transmission over the Internet or any wireless network can be guaranteed to be 100% secure. As a result, while we strive to protect your personal information, you acknowledge that: (a) there are security and privacy limitations inherent to the Internet which are beyond our control; and (b) security, integrity, and privacy of any and all information and data exchanged between you and us through this Site cannot be guaranteed. 
   
