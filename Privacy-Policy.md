@@ -1,4 +1,4 @@
-Privacy Policy 
+#Privacy Policy 
   
 Protecting your private information is our priority. This Statement of Privacy applies to ADHD Journal, and ADHD Journal and governs data collection and usage. For the purposes of this Privacy Policy, unless otherwise noted, all references to ADHD Journal include ADHD Journal. The ADHD Journal application is a Lifestyle, Journaling application. By using the ADHD Journal application, you consent to the data practices described in this statement. 
   
